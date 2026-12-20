@@ -7,10 +7,10 @@ Route::prefix('affiliate')->group(
                 Route::get('/', 'MarketplaceProducts\MarketplaceProductsController@index');
                 Route::get('/actions', 'MarketplaceProducts\MarketplaceProductsController@getActions');
 
-                Route::get('{affiliate_marketplace_products}/tags ', 'MarketplaceProducts\MarketplaceProductsController@tags');
-                Route::post('{affiliate_marketplace_products}/tags ', 'MarketplaceProducts\MarketplaceProductsController@saveTags');
-                Route::get('{affiliate_marketplace_products}/addresses ', 'MarketplaceProducts\MarketplaceProductsController@addresses');
-                Route::post('{affiliate_marketplace_products}/addresses ', 'MarketplaceProducts\MarketplaceProductsController@saveAddresses');
+                Route::get('{affiliate_marketplace_products}/tags', 'MarketplaceProducts\MarketplaceProductsController@tags');
+                Route::post('{affiliate_marketplace_products}/tags', 'MarketplaceProducts\MarketplaceProductsController@saveTags');
+                Route::get('{affiliate_marketplace_products}/addresses', 'MarketplaceProducts\MarketplaceProductsController@addresses');
+                Route::post('{affiliate_marketplace_products}/addresses', 'MarketplaceProducts\MarketplaceProductsController@saveAddresses');
 
                 Route::get('/{affiliate_marketplace_products}/{subObjects}', 'MarketplaceProducts\MarketplaceProductsController@relatedObjects');
                 Route::get('/{affiliate_marketplace_products}', 'MarketplaceProducts\MarketplaceProductsController@show');
@@ -28,10 +28,10 @@ Route::prefix('affiliate')->group(
                 Route::get('/', 'Stats\StatsController@index');
                 Route::get('/actions', 'Stats\StatsController@getActions');
 
-                Route::get('{affiliate_stats}/tags ', 'Stats\StatsController@tags');
-                Route::post('{affiliate_stats}/tags ', 'Stats\StatsController@saveTags');
-                Route::get('{affiliate_stats}/addresses ', 'Stats\StatsController@addresses');
-                Route::post('{affiliate_stats}/addresses ', 'Stats\StatsController@saveAddresses');
+                Route::get('{affiliate_stats}/tags', 'Stats\StatsController@tags');
+                Route::post('{affiliate_stats}/tags', 'Stats\StatsController@saveTags');
+                Route::get('{affiliate_stats}/addresses', 'Stats\StatsController@addresses');
+                Route::post('{affiliate_stats}/addresses', 'Stats\StatsController@saveAddresses');
 
                 Route::get('/{affiliate_stats}/{subObjects}', 'Stats\StatsController@relatedObjects');
                 Route::get('/{affiliate_stats}', 'Stats\StatsController@show');
@@ -49,10 +49,10 @@ Route::prefix('affiliate')->group(
                 Route::get('/', 'Accounts\AccountsController@index');
                 Route::get('/actions', 'Accounts\AccountsController@getActions');
 
-                Route::get('{affiliate_accounts}/tags ', 'Accounts\AccountsController@tags');
-                Route::post('{affiliate_accounts}/tags ', 'Accounts\AccountsController@saveTags');
-                Route::get('{affiliate_accounts}/addresses ', 'Accounts\AccountsController@addresses');
-                Route::post('{affiliate_accounts}/addresses ', 'Accounts\AccountsController@saveAddresses');
+                Route::get('{affiliate_accounts}/tags', 'Accounts\AccountsController@tags');
+                Route::post('{affiliate_accounts}/tags', 'Accounts\AccountsController@saveTags');
+                Route::get('{affiliate_accounts}/addresses', 'Accounts\AccountsController@addresses');
+                Route::post('{affiliate_accounts}/addresses', 'Accounts\AccountsController@saveAddresses');
 
                 Route::get('/{affiliate_accounts}/{subObjects}', 'Accounts\AccountsController@relatedObjects');
                 Route::get('/{affiliate_accounts}', 'Accounts\AccountsController@show');
@@ -70,10 +70,10 @@ Route::prefix('affiliate')->group(
                 Route::get('/', 'Customers\CustomersController@index');
                 Route::get('/actions', 'Customers\CustomersController@getActions');
 
-                Route::get('{affiliate_customers}/tags ', 'Customers\CustomersController@tags');
-                Route::post('{affiliate_customers}/tags ', 'Customers\CustomersController@saveTags');
-                Route::get('{affiliate_customers}/addresses ', 'Customers\CustomersController@addresses');
-                Route::post('{affiliate_customers}/addresses ', 'Customers\CustomersController@saveAddresses');
+                Route::get('{affiliate_customers}/tags', 'Customers\CustomersController@tags');
+                Route::post('{affiliate_customers}/tags', 'Customers\CustomersController@saveTags');
+                Route::get('{affiliate_customers}/addresses', 'Customers\CustomersController@addresses');
+                Route::post('{affiliate_customers}/addresses', 'Customers\CustomersController@saveAddresses');
 
                 Route::get('/{affiliate_customers}/{subObjects}', 'Customers\CustomersController@relatedObjects');
                 Route::get('/{affiliate_customers}', 'Customers\CustomersController@show');
